@@ -281,7 +281,7 @@ For bug reports, include your operating system, Python version, steps to reprodu
 
 ## 📄 Licence
 
-A licence has not yet been selected. Until one is added, do not assume permission to redistribute or modify the project beyond applicable law and GitHub's terms.
+This project is released under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## 👨‍💻 Author
 
