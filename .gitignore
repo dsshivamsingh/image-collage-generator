@@ -1,0 +1,14 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local input files and generated output
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
